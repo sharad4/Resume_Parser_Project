@@ -292,23 +292,6 @@ Contributions are welcome! Please follow these steps:
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## Author
-
-**Abdul Talha**
-- GitHub: [@abdultalha0862](https://github.com/abdultalha0862)
-
-## Acknowledgments
-
-- Skills taxonomy inspired by industry standards
-- Built with Python and Streamlit community tools
-- Designed for HR professionals and recruitment teams
-
-## Support
-
-For issues, questions, or feature requests:
-- Open an issue on [GitHub Issues](https://github.com/abdultalha0862/Resume_Parser_Project/issues)
-- Email: [your-email@example.com]
-
 ---
 
 **Made with ❤️ for efficient recruitment**
